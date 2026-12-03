@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Note on the demo data: venue names and coordinates in db/seed.sql and
-db/seed-demo.sql refer to real London places, but the prices, opening hours,
-desk facts and reviews are illustrative demo data, not verified claims about
-those businesses. See the header of each seed file.
