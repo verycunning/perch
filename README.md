@@ -19,6 +19,9 @@ npm run dev          # → http://localhost:5173
 so the server needs no build step — but note that Node's *built-in* type stripping is
 not enabled in every distribution, which is exactly why `tsx` is a dependency.
 
+> If `npm run dev` ever fails with an esbuild error, npm 11 blocked the package's
+> postinstall: run `npm install-scripts approve esbuild && npm rebuild esbuild`.
+
 **Demo accounts** (password `perchdemo123`, real PBKDF2 hashes in the seed):
 `maya@perch.demo` user · `tom@perch.demo` operator (owns 2 venues) · `priya@perch.demo`
 operator · `sam@perch.demo` admin. The login screen has one-tap chip buttons for each.
