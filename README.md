@@ -1,5 +1,8 @@
 # Perch — find a free desk, right now
 
+[![CI](https://github.com/verycunning/perch/actions/workflows/ci.yml/badge.svg)](https://github.com/verycunning/perch/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4338ca.svg)](LICENSE)
+
 A PWA for finding free-to-use hotdesks in public buildings, cafés and libraries — with
 **live seat reports**, **structured desk facts**, **operator-claimed listings** and a
 **moderation console**.
@@ -185,3 +188,8 @@ not ISO `…T…Z`, because `'T' > ' '` breaks every `datetime('now')` compariso
 | [db/schema.sql](db/schema.sql) | 14 tables, 4 views, indexes |
 | [db/seed.sql](db/seed.sql) | 10 real venues, 14 reviews, live reports at relative times |
 | [db/seed-demo.sql](db/seed-demo.sql) | Generated: 32 more venues, 16 users, ~120 reviews, offers, analytics |
+
+## License
+
+MIT — see [LICENSE](LICENSE). The seed data is illustrative: venue names are real,
+but prices, hours and reviews are demo values, not verified claims.
