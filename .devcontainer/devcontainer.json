@@ -1,0 +1,21 @@
+{
+  "name": "Perch",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "forwardPorts": [5173, 8787],
+  "portsAttributes": {
+    "5173": {
+      "label": "Perch — dev (hot reload)",
+      "onAutoForward": "notify"
+    },
+    "8787": {
+      "label": "Perch — production build (PWA install + offline)",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "npm install && npm run db:reset",
+  "postAttachCommand": "echo '\\n  Perch is ready.\\n  Dev:  npm run dev        → port 5173\\n  PWA:  npm run build && npm start → port 8787\\n  Data: npm run demo:live   → re-warm seat reports\\n'",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb"
+  }
+}

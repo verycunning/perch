@@ -1,0 +1,41 @@
+{
+  "name": "perch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "description": "Perch — find a free desk, right now. PWA for free hotdesks in cafes, libraries and public buildings.",
+  "scripts": {
+    "dev": "node --import tsx src/server/index.node.ts",
+    "build": "vite build",
+    "start": "NODE_ENV=production node --import tsx src/server/index.node.ts",
+    "preview": "npm run build && npm start",
+    "db:reset": "node scripts/db-reset.mjs",
+    "seed:gen": "node scripts/gen-seed.mjs",
+    "demo:live": "node --import tsx scripts/refresh-live.mjs",
+    "icons": "node scripts/icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/smoke.mjs",
+    "verify": "node scripts/verify.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.13.23",
+    "leaflet": "^1.9.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.65.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

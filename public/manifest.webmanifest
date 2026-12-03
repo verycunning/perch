@@ -1,0 +1,21 @@
+{
+  "name": "Perch — find a free desk",
+  "short_name": "Perch",
+  "description": "Live seat reports from people working in cafes, libraries and public buildings near you.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4338CA",
+  "categories": ["productivity", "travel", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Near me", "url": "/?near=1" },
+    { "name": "Saved", "url": "/saved" }
+  ]
+}
